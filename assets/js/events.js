@@ -139,7 +139,7 @@ window.RTW_EVENTS = [
       "Students built websites, apps, AI tools and hardware aimed at real problems in their schools and communities.",
     format: "Online",
     url: null,
-    participants: 450,
+    participants: 448,
     projects: null,
     prizes: 23,
     // Rubric exactly as published on the ImpactHack 2026 Devpost page
