@@ -54,7 +54,7 @@ window.RTW_EVENTS = [
     rubricUrl: "https://global-ai-builders-challenge.devpost.com/resources",
     rubricUnit: "points",
     participants: 634,
-    projects: null,
+    projects: 140,
     prizes: 34,
     // Rubric sections and points as published on the Devpost page (out of 100)
     judging: [

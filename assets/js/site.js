@@ -72,9 +72,9 @@
 
   function statsLine(e) {
     var parts = [];
-    if (e.participants) parts.push(num(e.participants) + " participants");
-    if (e.projects) parts.push(num(e.projects) + " projects");
-    if (e.prizes) parts.push(num(e.prizes) + " prizes");
+    if (e.participants) parts.push(num(e.participants) + "\u00a0participants");
+    if (e.projects) parts.push(num(e.projects) + "\u00a0projects");
+    if (e.prizes) parts.push(num(e.prizes) + "\u00a0prizes");
     return parts.join(" · ");
   }
 
