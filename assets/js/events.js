@@ -124,9 +124,9 @@ window.RTW_EVENTS = [
       }
     ],
     winners: [
-      { place: "1st Place Overall", project: "HOUND" },
-      { place: "2nd Place Overall", project: "Ghostrun" },
-      { place: "3rd Place Overall", project: "Redline" }
+      { place: "1st Place Overall", project: "HOUND", url: "https://global-ai-builders-challenge.devpost.com/submissions/1317945-hound" },
+      { place: "2nd Place Overall", project: "Ghostrun", url: "https://global-ai-builders-challenge.devpost.com/submissions/1321696-ghostrun" },
+      { place: "3rd Place Overall", project: "Redline", url: "https://global-ai-builders-challenge.devpost.com/submissions/1322919-redline" }
     ]
   },
   {
