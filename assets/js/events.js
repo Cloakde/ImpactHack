@@ -72,7 +72,16 @@ window.RTW_EVENTS = [
       { name: "Rayyan Hashmi", role: "Co-founder, MeltingPot" },
       { name: "Takoua El Bejaoui", role: "Mechanical & Aerospace Engineer | Research & Design Experience at Stanford University | Computer Science & Engineering Educator" },
       { name: "Muhammad Abdullah Nazeer", role: "Software Engineer | AI & Machine Learning Instructor at iCodeGuru | LLM Integration & Web Application Development" },
-      { name: "Spencer Morgan", role: "Co-Founder, Meltingpot | Game Developer & Entrepreneur" }
+      { name: "Morgan Spencer", role: "Co-Founder, Meltingpot | Game Developer & Entrepreneur" },
+      { name: "Haresh Meghwar", role: "Software Engineer | Stanford Code in Place Section Leader | Hackathon Competitor & Mentor" },
+      { name: "Zaara Mohamed", role: "Student | Community Career Workshop Project" },
+      { name: "Lena Abadalrahman", role: "Judge, Design Quality & User Experience" },
+      { name: "Raeed Ahmed", role: "Electrical Engineering Student | Digital Logic Design & Automation Simulation" },
+      { name: "Subash Rajaseelan", role: "Chief of Staff, SigIQ.ai" },
+      { name: "Umar Akhtar", role: "Computer Science Graduate | AI Developer | Hackathon Judge & Mentor" },
+      { name: "Yogen Ghodke", role: "AI Solutions Engineer at Hexaware | Creator of ListenToMe" },
+      { name: "Jhan Liufu", role: "Caltech PhD Student in NeuroAI & Brain–Computer Interfaces | Co-founder, AARC" },
+      { name: "Roman Makeev", role: "Co-founder & Chief Product Officer, Level 26 Games | Mobile Game Development" }
     ],
     // Sponsors and what they gave
     sponsors: [
@@ -145,7 +154,7 @@ window.RTW_EVENTS = [
     judges: [
       { name: "Ahmad Abuizzah" },
       { name: "Rayyan Hashmi" },
-      { name: "Spencer Morgan" },
+      { name: "Morgan Spencer" },
       { name: "Adam Ali" },
       { name: "Ismail Bashandy" },
       { name: "Shayan Hoque" }
