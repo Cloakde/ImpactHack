@@ -101,10 +101,12 @@
     document.querySelectorAll("[data-next-date]").forEach(function (el) {
       el.textContent = String(next.dateLabel || "").toLowerCase();
     });
-    document.querySelectorAll("[data-next-build]").forEach(function (el) {
-      el.textContent = next.build;
-    });
   }
+
+  // With nothing scheduled, the home page still counts up to the next build number
+  document.querySelectorAll("[data-next-build]").forEach(function (el) {
+    el.textContent = next ? next.build : "build #" + pad(events.length + 1);
+  });
 
   // Hackathons page: the featured next event
   document.querySelectorAll("[data-next]").forEach(function (el) {
@@ -360,15 +362,18 @@
       : '<span class="' + cls + '">' + img + "</span>";
   }
 
-  function sponsorCard(x, withEvents) {
+  function sponsorName(x) {
     var url = safeUrl(x.url);
-    var name = url
+    return url
       ? '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(x.name) + "</a>"
       : esc(x.name);
+  }
+
+  function sponsorCard(x, withEvents) {
     return (
       '<li class="sponsor-card">' +
         logoTile(x) +
-        '<h3 class="sponsor-card__name">' + name + "</h3>" +
+        '<h3 class="sponsor-card__name">' + sponsorName(x) + "</h3>" +
         (x.contribution ? '<p class="sponsor-card__gift">' + esc(x.contribution) + "</p>" : "") +
         (withEvents ? '<div class="person__events">' + eventChips(x.events) + "</div>" : "") +
       "</li>"
@@ -410,7 +415,7 @@
     var section = el.closest("[data-reveal]");
     if (!allSponsors.length) return;
     el.innerHTML = '<ul class="supporters">' + allSponsors.map(function (x) {
-      return "<li>" + logoTile(x, true) + "</li>";
+      return "<li>" + logoTile(x, true) + '<p class="supporters__name">' + sponsorName(x) + "</p></li>";
     }).join("") + "</ul>";
     if (section) section.hidden = false;
   });

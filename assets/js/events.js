@@ -13,9 +13,10 @@
  *   description   One or two sentences.
  *   format        e.g. "Online".
  *   url           Devpost (or other) link. Use null to hide the link.
- *   participants  Number of participants (past events). Optional.
+ *   participants  Number of registered participants (past events). Optional.
+ *                 Added up as "registrations", since people can enter more than once.
  *   projects      Number of submitted projects (past events). Optional.
- *   prizes        Number of prizes awarded (past events). Optional.
+ *   prizes        Number of prizes offered. Optional.
  *   rubricUrl     Optional link to the full rubric (e.g. the Devpost Resources page).
  *   rubricUnit    "points" to show weights as points instead of percentages.
  *   judging       Optional rubric for this hackathon, e.g.
@@ -34,6 +35,7 @@
  *                 hidden until at least one hackathon lists a sponsor.
  *   winners       Optional list of winners for past events, e.g.
  *                 [{ place: "1st", project: "Project name", url: "https://..." }]
+ *                 url is optional; without it the project name is shown as plain text.
  *
  * When a hackathon ends: set status to "past", fill in the numbers
  * (and winners if you like), then add the next one as "upcoming".
@@ -41,16 +43,18 @@
 window.RTW_EVENTS = [
   {
     name: "Global AI Builder’s Challenge",
-    status: "upcoming",
+    status: "past",
     date: "2026-11-21",
     dateLabel: "Nov 21–28, 2026",
     theme: "Build something that uses AI to help people learn, create, or make an everyday task easier",
     description:
-      "Free and online for students aged 13 and up. Work solo or in a team of up to six to build a new project or meaningfully improve an existing one. Submissions close November 28 at 3:00 p.m. PST, and winners are announced December 5.",
+      "Students aged 13 and up worked solo or in teams of up to six to build a new project or meaningfully improve an existing one. Submissions closed November 28, and winners were announced December 5, 2026.",
     format: "Online",
     url: "https://global-ai-builders-challenge.devpost.com/",
     rubricUrl: "https://global-ai-builders-challenge.devpost.com/resources",
     rubricUnit: "points",
+    participants: 634,
+    projects: null,
     prizes: 34,
     // Rubric sections and points as published on the Devpost page (out of 100)
     judging: [
@@ -70,8 +74,15 @@ window.RTW_EVENTS = [
       { name: "Muhammad Abdullah Nazeer", role: "Software Engineer | AI & Machine Learning Instructor at iCodeGuru | LLM Integration & Web Application Development" },
       { name: "Spencer Morgan", role: "Co-Founder, Meltingpot | Game Developer & Entrepreneur" }
     ],
-    // Sponsors and what they gave, as confirmed on the Devpost page
+    // Sponsors and what they gave
     sponsors: [
+      {
+        // Year-round sponsor: list them under each of the year's hackathons
+        name: "Active IT Prep",
+        url: "https://activeitprep.com/",
+        logo: "assets/img/sponsors/active-it-prep.png",
+        contribution: "Complimentary lifetime access to Active IT Prep for every member of the first-place team, plus 20% off networking and security simulators and study workbooks for all participants."
+      },
       {
         name: "Adaption Labs",
         url: "https://adaptionlabs.ai/",
@@ -102,6 +113,11 @@ window.RTW_EVENTS = [
         logo: "assets/img/sponsors/art-of-problem-solving.png",
         contribution: "Four $25 AoPS product coupons, awarded as prizes."
       }
+    ],
+    winners: [
+      { place: "1st Place Overall", project: "HOUND" },
+      { place: "2nd Place Overall", project: "Ghostrun" },
+      { place: "3rd Place Overall", project: "Redline" }
     ]
   },
   {

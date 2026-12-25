@@ -20,14 +20,14 @@ Plain HTML, CSS and JavaScript with no build step, so it can be hosted for free 
 
 Edit **`assets/js/events.js`**. It's the only file you need to touch. The field list is at the top of the file.
 
-- The soonest `"upcoming"` event is featured on the Hackathons page, and its date shows in the home page status bar.
+- The soonest `"upcoming"` event is featured on the Hackathons page, and its date shows in the home page status bar. When there isn't one, both say the next hackathon is coming soon.
 - `"past"` events fill the Archive page, grouped by year, newest first.
 - Build numbers (`build #001`, `#002`, ...) and release tags (`v2026.10`) are worked out from the dates.
-- Running totals (hackathons run, participants, prizes) are added up from every past event's `participants` and `prizes`, and appear on the Archive, Hackathons and Sponsor pages.
+- Running totals (hackathons run, registrations, prizes) are added up from every past event's `participants` and `prizes`, and appear on the Archive, Hackathons and Sponsor pages. Participants are totaled as "registrations" because the same person can enter more than one hackathon. The numbers typed into those pages are fallbacks for visitors without JavaScript, so update them when an event ends.
 
 Each hackathon can have its own judging rubric (`judging`). The next hackathon's rubric is drawn to scale on the Hackathons page as soon as you add it; until then the page says the rubric is published with the theme.
 
-List each hackathon's `judges` and `sponsors` in the same entry. They're thanked on the Credits page (one entry per person, with every hackathon they helped), shown as "Meet the judges" on the Hackathons page for the next event, and named in the archive. Sponsor sections stay hidden until the first sponsor is added. Put sponsor logos in `assets/img/sponsors/`; they're shown on light tiles, so logos made for white backgrounds work as-is. The next hackathon's sponsors and what they give also appear on the Hackathons page.
+List each hackathon's `judges` and `sponsors` in the same entry. They're thanked on the Credits page (one entry per person, with every hackathon they helped), shown as "Meet the judges" on the Hackathons page for the next event, and named in the archive. Sponsor sections stay hidden until the first sponsor is added. Put sponsor logos in `assets/img/sponsors/`; they're shown on light tiles, so logos made for white backgrounds work as-is. The next hackathon's sponsors and what they give also appear on the Hackathons page. Year-round sponsors (currently Active IT Prep) need an entry under each hackathon they cover.
 
 When a hackathon ends, change its `status` to `"past"`, fill in `participants`, `prizes` and optionally `projects` and `winners`, and add the next season's event as `"upcoming"`.
 
